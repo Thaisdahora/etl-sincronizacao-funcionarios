@@ -13,6 +13,8 @@ A arquitetura automatiza a extração da base de funcionários ativos de um banc
 * **Armazenamento Intermediário:** Excel via OneDrive
 * **Orquestração e Carga:** Power Automate Cloud
 * **Destino Final:** SharePoint Online (Base para os aplicativos corporativos)
+* <img width="842" height="647" alt="image" src="https://github.com/user-attachments/assets/fb1ccea3-fc85-4cd5-8566-eee17f1993ed" />
+
 
 ## ⚙️ O Fluxo de Dados
 
